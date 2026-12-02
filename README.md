@@ -2,7 +2,7 @@
 
 Run BaseCache, Fiddler, HybriMoE and MoeCache on BF16 DeepSeek-V2-Lite-Chat with one GPU and 16 physical CPU cores.
 
-## NIPA B200 results
+## Results
 
 Aggregate generated tokens per second on one B200 and 16 NUMA-local Xeon 6960P cores. The workload generates 16 tokens for each of three prompts at batch size one. Timing includes prefill and excludes model loading and warmup.
 
